@@ -1,1 +1,1 @@
-database-diagram.png
+[alt text](../database-diagram.png)
