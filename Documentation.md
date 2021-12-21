@@ -1,1 +1,1 @@
-Database diagram
+Database diagram ! [123](https://github.com/AIDARXAN/SchemaCrawler-Action-Usage-Example/releases/download/development/database-diagram.svg)
